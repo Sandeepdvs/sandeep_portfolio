@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sandeep D V S | Physical Design Engineer</title>
+  <meta name="description" content="Duravasula Venkat Sai Sandeep, Synthesis and Physical Design Engineer with 3.4+ years of RTL-to-GDSII experience on 7nm, 16nm and 28nm nodes." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <canvas id="chip-bg" aria-hidden="true"></canvas>
+
+  <header class="nav">
+    <a class="logo" href="#top"><span class="mono">&lt;</span>Sandeep<span class="mono">/&gt;</span></a>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#flow">Flow</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <p class="mono eyebrow">// Synthesis &amp; Physical Design Engineer</p>
+      <h1>Duravasula Venkat Sai <span class="accent">Sandeep</span></h1>
+      <p class="lead">I take designs from <strong>RTL to GDSII</strong>, closing timing, congestion and signoff on advanced process nodes.</p>
+      <div class="stats">
+        <div><span class="num">3.4+</span><span class="lbl">Years experience</span></div>
+        <div><span class="num">7 · 16 · 28</span><span class="lbl">nm process nodes</span></div>
+        <div><span class="num">4</span><span class="lbl">Block-level projects</span></div>
+      </div>
+      <div class="cta">
+        <a class="btn primary" href="#experience">View projects</a>
+        <a class="btn" href="#contact">Get in touch</a>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <h2><span class="mono">01.</span> About</h2>
+      <div class="about-grid">
+        <div>
+          <p>I'm a Synthesis and Physical Design Engineer based in <strong>Hyderabad, India</strong>, with hands-on experience across the full ASIC implementation flow: synthesis, floorplanning, placement, clock tree synthesis, routing and static timing analysis.</p>
+          <p>I've worked on block-level implementation and timing closure for clients including <strong>Tenstorrent</strong>, <strong>Britesemi</strong>, <strong>CevaIP</strong> and <strong>Turing</strong>, using Synopsys Fusion Compiler, ICC2, Design Compiler, PrimeTime and Cadence Innovus.</p>
+          <p>I enjoy the puzzle of PPA: squeezing area, meeting timing and keeping designs routable and signoff-clean.</p>
+        </div>
+        <ul class="facts">
+          <li><span>Location</span>Hyderabad, India</li>
+          <li><span>Focus</span>Block-level PnR &amp; timing closure</li>
+          <li><span>Nodes</span>7nm, 16nm, 28nm</li>
+          <li><span>Availability</span>Open to opportunities</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- FLOW -->
+    <section id="flow" class="section">
+      <h2><span class="mono">02.</span> RTL → GDSII Flow</h2>
+      <p class="muted">The stages I own day to day.</p>
+      <ol class="flow">
+        <li><b>Synthesis</b><small>Tech mapping, SDC validation, QoR</small></li>
+        <li><b>Floorplan</b><small>Macro placement, ports, die size</small></li>
+        <li><b>Placement</b><small>Bounds, congestion control</small></li>
+        <li><b>CTS</b><small>Latency &amp; skew tuning</small></li>
+        <li><b>Routing</b><small>Global &amp; detailed, crosstalk</small></li>
+        <li><b>STA &amp; ECO</b><small>Setup/hold, DRV fixes</small></li>
+        <li><b>Signoff</b><small>IR drop, PV, GDSII</small></li>
+      </ol>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section">
+      <h2><span class="mono">03.</span> Project Experience</h2>
+
+      <article class="card">
+        <header>
+          <div>
+            <h3>PULPino SoC: Synthesis &amp; PD for PPA Optimization</h3>
+            <p class="meta">SpiderChip · Client: Turing</p>
+          </div>
+          <span class="date">Aug 2026 – Nov 2026</span>
+        </header>
+        <div class="tags"><span>Fusion Compiler</span><span>16nm</span><span>6 macros</span></div>
+        <ul>
+          <li>Ran synthesis, technology mapping and gate-level netlist generation in Fusion Compiler.</li>
+          <li>Analyzed synthesis reports to find area bottlenecks and reduce mapped standard-cell area while holding timing.</li>
+          <li>Performed floorplanning, placement optimization, congestion analysis, CTS and global/detailed routing.</li>
+          <li>Analyzed setup/hold, critical paths and DRVs, and compared baseline vs. optimized PPA reports.</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <header>
+          <div>
+            <h3>7nm Block Implementation: Netlist to GDSII</h3>
+            <p class="meta">Bitsilica · Client: Tenstorrent</p>
+          </div>
+          <span class="date">Jul 2025 – May 2026</span>
+        </header>
+        <div class="tags"><span>Fusion Compiler</span><span>7nm</span><span>42 macros</span></div>
+        <ul>
+          <li>Executed block-level PnR through routing and supported signoff closure (IR, PV).</li>
+          <li>Used Chip Integration Checker for floorplan checks; ran congestion, die-size and port-placement experiments.</li>
+          <li>Resolved post-placement timing with bounds and fixed CTS latency issues.</li>
+          <li>Fixed setup/hold and crosstalk; reduced IR drop near ports with cell-padding strategies.</li>
+          <li>Cleared post-route shorts/opens and assisted ECOs for timing and DRV.</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <header>
+          <div>
+            <h3>16nm Block: Floorplan to GDSII with Timing Closure</h3>
+            <p class="meta">Bitsilica · Client: Britesemi</p>
+          </div>
+          <span class="date">Aug 2024 – May 2025</span>
+        </header>
+        <div class="tags"><span>ICC2</span><span>16nm</span><span>36 macros</span></div>
+        <ul>
+          <li>Built the floorplan from data-flow flylines for a contiguous standard-cell core area.</li>
+          <li>Placed macros manually following macro guidelines.</li>
+          <li>Iterated place-opt and floorplan runs to control congestion; added bounds to hold timing.</li>
+          <li>Resolved setup/hold, transition and capacitance violations through routing and ECOs.</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <header>
+          <div>
+            <h3>28nm Block: Synthesis, PnR &amp; STA @ 500 MHz</h3>
+            <p class="meta">Risetime · Client: CevaIP</p>
+          </div>
+          <span class="date">Jul 2023 – Mar 2024</span>
+        </header>
+        <div class="tags"><span>Design Compiler</span><span>Innovus</span><span>PrimeTime</span><span>28nm</span><span>5 clocks · 9 metals</span></div>
+        <ul>
+          <li>Performed synthesis and implementation from RTL through GDSII.</li>
+          <li>Validated SDC: clocks, generated clocks, false paths and multicycle paths.</li>
+          <li>Debugged unconstrained endpoints, unconnected ports and arc mismatches.</li>
+          <li>Improved QoR with logic restructuring and retiming; kept positive slack.</li>
+          <li>Used PrimeTime for STA, cleared DRVs, and did macro placement and ECO timing fixes.</li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+      <h2><span class="mono">04.</span> Skills &amp; Tools</h2>
+      <div class="skills-grid">
+        <div class="skill-box">
+          <h3>Physical Design</h3>
+          <div class="chips">
+            <span>Synthesis</span><span>Floorplanning</span><span>Placement</span><span>CTS</span><span>Routing</span><span>P&amp;R</span><span>Timing Closure</span><span>ECO</span><span>IR Drop</span><span>Physical Verification</span><span>DRV</span><span>Congestion Optimization</span><span>Crosstalk</span>
+          </div>
+        </div>
+        <div class="skill-box">
+          <h3>EDA Tools</h3>
+          <div class="chips">
+            <span>Synopsys Fusion Compiler</span><span>Synopsys ICC2</span><span>Synopsys Design Compiler</span><span>Synopsys PrimeTime</span><span>Cadence Innovus</span><span>Chip Integration Checker</span>
+          </div>
+        </div>
+        <div class="skill-box">
+          <h3>Technologies</h3>
+          <div class="chips"><span>7nm</span><span>16nm</span><span>28nm</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="section">
+      <h2><span class="mono">05.</span> Education</h2>
+      <div class="edu">
+        <div class="edu-item">
+          <span class="year">2022</span>
+          <div><h3>M.Tech</h3><p>Gayatri Vidya Parishad College of Engineering (A)</p></div>
+        </div>
+        <div class="edu-item">
+          <span class="year">2019</span>
+          <div><h3>B.Tech</h3><p>Gayatri Vidya Parishad College of Engineering (A)</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact">
+      <h2><span class="mono">06.</span> Get in Touch</h2>
+      <p>I'm open to Physical Design and STA roles. Feel free to reach out.</p>
+      <div class="cta">
+        <!-- TODO: add confirmed contact links (email / LinkedIn) -->
+        <a class="btn primary" href="https://github.com/Sandeepdvs" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p class="mono">© <span id="year"></span> Duravasula Venkat Sai Sandeep · Built with HTML &amp; CSS, hosted on GitHub Pages</p>
+  </footer>
+
+  <script src="assets/main.js"></script>
+</body>
+</html>
