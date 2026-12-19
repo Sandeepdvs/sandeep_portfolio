@@ -103,3 +103,36 @@ window.addEventListener("resize", () => {
     if (reduceMotion) draw();
   }, 200);
 });
+
+// Floorplan status readout
+const status = document.querySelector(".die-status");
+const defaultStatus = status ? status.textContent : "";
+document.querySelectorAll(".blk").forEach((blk) => {
+  const show = () => (status.textContent = "> " + blk.dataset.desc);
+  const reset = () => (status.textContent = defaultStatus);
+  blk.addEventListener("mouseenter", show);
+  blk.addEventListener("focus", show);
+  blk.addEventListener("mouseleave", reset);
+  blk.addEventListener("blur", reset);
+});
+
+// Timing closure: bars go from violated (red) to met (green) when scrolled into view
+const timing = document.getElementById("timing");
+if (timing) {
+  if (!("IntersectionObserver" in window) || reduceMotion) {
+    timing.classList.add("closed");
+  } else {
+    const io = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((e) => {
+          if (e.isIntersecting) {
+            setTimeout(() => timing.classList.add("closed"), 400);
+            io.disconnect();
+          }
+        });
+      },
+      { threshold: 0.6 }
+    );
+    io.observe(timing);
+  }
+}
