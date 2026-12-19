@@ -170,3 +170,13 @@ if (htree) {
     leaf.addEventListener("blur", off);
   });
 }
+
+// Tap / Enter toggles the CTS card's extra sketch (touch screens have no hover)
+const ctsCard = document.querySelector(".leaf-l1");
+if (ctsCard) {
+  const toggle = () => ctsCard.classList.toggle("open");
+  ctsCard.addEventListener("click", toggle);
+  ctsCard.addEventListener("keydown", (e) => {
+    if (e.key === "Enter" || e.key === " ") { e.preventDefault(); toggle(); }
+  });
+}

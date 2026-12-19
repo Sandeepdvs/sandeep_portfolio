@@ -230,9 +230,18 @@
           <div class="chips"><span>Floorplanning</span><span>Macro placement</span><span>Placement</span><span>Routing</span><span>Congestion optimization</span></div>
         </article>
         <article class="leaf leaf-l1" data-leaf="l1" tabindex="0">
-          <span class="leaf-tag mono">sink[1]</span>
+          <span class="leaf-tag mono">sink[1] <em class="cts-hint">· hover / tap to expand</em></span>
           <h3>CTS &amp; Timing Closure</h3>
           <div class="chips"><span>Clock tree synthesis</span><span>Latency &amp; skew</span><span>STA</span><span>Setup / hold fixes</span><span>ECO</span><span>Crosstalk</span></div>
+          <div class="cts-mini" aria-label="Multi-source CTS sketch: a clock spine with tap drivers feeding fishbone ribs">
+            <span class="mono cts-mini-tag">alt topology // multi-source CTS (fishbone)</span>
+            <svg viewBox="0 0 250 90">
+              <path class="msrc" d="M4 37 L20 45 L4 53 Z"/>
+              <line class="spine" x1="20" y1="45" x2="232" y2="45"/>
+              <line class="rib" x1="70" y1="14" x2="70" y2="76"/><line class="stub" x1="70" y1="14" x2="82" y2="14"/><rect class="ff" x="82" y="11" width="6" height="6"/><line class="stub" x1="70" y1="30" x2="82" y2="30"/><rect class="ff" x="82" y="27" width="6" height="6"/><line class="stub" x1="70" y1="60" x2="82" y2="60"/><rect class="ff" x="82" y="57" width="6" height="6"/><line class="stub" x1="70" y1="76" x2="82" y2="76"/><rect class="ff" x="82" y="73" width="6" height="6"/><path class="tap" d="M65 40 L75 45 L65 50 Z"/><line class="rib" x1="120" y1="14" x2="120" y2="76"/><line class="stub" x1="120" y1="14" x2="132" y2="14"/><rect class="ff" x="132" y="11" width="6" height="6"/><line class="stub" x1="120" y1="30" x2="132" y2="30"/><rect class="ff" x="132" y="27" width="6" height="6"/><line class="stub" x1="120" y1="60" x2="132" y2="60"/><rect class="ff" x="132" y="57" width="6" height="6"/><line class="stub" x1="120" y1="76" x2="132" y2="76"/><rect class="ff" x="132" y="73" width="6" height="6"/><path class="tap" d="M115 40 L125 45 L115 50 Z"/><line class="rib" x1="170" y1="14" x2="170" y2="76"/><line class="stub" x1="170" y1="14" x2="182" y2="14"/><rect class="ff" x="182" y="11" width="6" height="6"/><line class="stub" x1="170" y1="30" x2="182" y2="30"/><rect class="ff" x="182" y="27" width="6" height="6"/><line class="stub" x1="170" y1="60" x2="182" y2="60"/><rect class="ff" x="182" y="57" width="6" height="6"/><line class="stub" x1="170" y1="76" x2="182" y2="76"/><rect class="ff" x="182" y="73" width="6" height="6"/><path class="tap" d="M165 40 L175 45 L165 50 Z"/><line class="rib" x1="220" y1="14" x2="220" y2="76"/><line class="stub" x1="220" y1="14" x2="232" y2="14"/><rect class="ff" x="232" y="11" width="6" height="6"/><line class="stub" x1="220" y1="30" x2="232" y2="30"/><rect class="ff" x="232" y="27" width="6" height="6"/><line class="stub" x1="220" y1="60" x2="232" y2="60"/><rect class="ff" x="232" y="57" width="6" height="6"/><line class="stub" x1="220" y1="76" x2="232" y2="76"/><rect class="ff" x="232" y="73" width="6" height="6"/><path class="tap" d="M215 40 L225 45 L215 50 Z"/>
+              <path class="spine-pulse" pathLength="100" d="M20 45 H232"/>
+            </svg>
+          </div>
         </article>
         <article class="leaf leaf-l3" data-leaf="l3" tabindex="0">
           <span class="leaf-tag mono">sink[3]</span>
