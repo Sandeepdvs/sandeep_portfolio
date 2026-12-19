@@ -180,7 +180,6 @@ footer { text-align: center; padding: 2rem; border-top: 1px solid var(--line); c
 .trow:nth-child(4) .tbar i { width: 25%; transition-delay: .3s; }
 .trow:nth-child(5) .tbar i { width: 45%; transition-delay: .45s; }
 .timing.closed .tbar i { width: 100%; background: var(--accent); }
-.tnote { color: var(--muted); font-size: .85rem; margin-top: .9rem; }
 
 @media (max-width: 860px) {
   .hero { grid-template-columns: 1fr; padding: 3rem 0; min-height: auto; }
@@ -286,35 +285,3 @@ main { max-width: 1150px; }
 @media (prefers-reduced-motion: reduce) {
   .htree.ticking .pulse, .htree.ticking .leaf::after { animation: none; }
 }
-
-/* CTS card: hidden multi-source / fishbone sketch */
-.cts-hint { font-style: normal; color: var(--muted); }
-.leaf-l1 { cursor: pointer; }
-.cts-mini { max-height: 0; opacity: 0; overflow: hidden; transition: max-height .45s ease, opacity .35s ease, margin .35s; }
-.leaf-l1:hover .cts-mini, .leaf-l1:focus-within .cts-mini, .leaf-l1.open .cts-mini { max-height: 160px; opacity: 1; margin-top: 1rem; }
-.leaf-l1:hover .cts-hint, .leaf-l1.open .cts-hint, .leaf-l1:focus .cts-hint { visibility: hidden; }
-.cts-mini-tag { display: block; font-size: .68rem; color: var(--accent); margin-bottom: .4rem; }
-.cts-mini svg { width: 100%; height: auto; display: block; border-top: 1px dashed var(--line); padding-top: .5rem; }
-.msrc, .tap { fill: var(--accent-2); }
-.spine { stroke: var(--accent-2); stroke-width: 3; }
-.rib { stroke: rgba(245, 185, 66, .6); stroke-width: 1.6; }
-.stub { stroke: rgba(54, 226, 180, .5); stroke-width: 1; }
-.ff { fill: var(--accent); }
-.spine-pulse { fill: none; stroke: #fff6d8; stroke-width: 3; stroke-linecap: round; stroke-dasharray: 8 300; stroke-dashoffset: 10; }
-.leaf-l1:hover .spine-pulse, .leaf-l1.open .spine-pulse { animation: spinepulse 1.6s linear infinite; }
-@keyframes spinepulse { to { stroke-dashoffset: -100; } }
-@media (prefers-reduced-motion: reduce) { .spine-pulse { animation: none !important; } }
-/* Desktop: show the sketch as a floating panel under the card so the tree layout doesn't shift */
-@media (min-width: 861px) {
-  .leaf-l1 { z-index: 3; }
-  .cts-mini {
-    position: absolute; left: -1px; right: -1px; top: calc(100% - 6px);
-    background: #111a2b; border: 1px solid var(--accent-2); border-top: 0;
-    border-radius: 0 0 var(--radius) var(--radius); padding: 0 1.3rem;
-    pointer-events: none;
-  }
-  .leaf-l1:hover .cts-mini, .leaf-l1:focus-within .cts-mini, .leaf-l1.open .cts-mini { margin-top: 0; padding: .9rem 1.3rem 1rem; }
-  .leaf-l1:hover, .leaf-l1.open, .leaf-l1:focus-visible { border-radius: var(--radius) var(--radius) 0 0; }
-}
-.leaf-l1.open { border-color: var(--accent-2); box-shadow: 0 0 0 1px var(--accent-2); }
-@media (min-width: 861px) { .leaf-l1:hover .cts-mini, .leaf-l1.open .cts-mini { box-shadow: 0 0 0 1px var(--accent-2), 0 12px 30px rgba(0,0,0,.5); } }
