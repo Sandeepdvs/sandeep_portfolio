@@ -136,3 +136,37 @@ if (timing) {
     io.observe(timing);
   }
 }
+
+// Clock H-tree: start the clock when visible, highlight a leaf's path on hover/focus
+const htree = document.getElementById("htree");
+if (htree) {
+  if ("IntersectionObserver" in window) {
+    new IntersectionObserver(
+      (entries) => entries.forEach((e) => htree.classList.toggle("ticking", e.isIntersecting)),
+      { threshold: 0.25 }
+    ).observe(htree);
+  } else {
+    htree.classList.add("ticking");
+  }
+  // Mobile spine should stop at the last sink pin
+  const setSpine = () => {
+    const leaves = htree.querySelectorAll(".leaf");
+    let last = leaves[0];
+    leaves.forEach((l) => { if (l.offsetTop > last.offsetTop) last = l; });
+    const end = htree.offsetHeight - (last.offsetTop + last.offsetHeight / 2);
+    htree.style.setProperty("--spine-end", end + "px");
+  };
+  setSpine();
+  window.addEventListener("resize", setSpine);
+  window.addEventListener("load", setSpine);
+
+  htree.querySelectorAll(".leaf").forEach((leaf) => {
+    const wire = htree.querySelector(`.wire[data-leaf="${leaf.dataset.leaf}"]`);
+    const on = () => wire && wire.classList.add("hot");
+    const off = () => wire && wire.classList.remove("hot");
+    leaf.addEventListener("mouseenter", on);
+    leaf.addEventListener("focus", on);
+    leaf.addEventListener("mouseleave", off);
+    leaf.addEventListener("blur", off);
+  });
+}
